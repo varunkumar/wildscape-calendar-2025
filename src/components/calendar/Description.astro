@@ -1,0 +1,23 @@
+---
+interface Props {
+  price: string;
+}
+
+const { price } = Astro.props;
+---
+
+<section class="snap-start min-h-screen bg-white flex items-center py-16">
+  <div class="container mx-auto px-4 max-w-3xl">
+    <div class="font-lato space-y-6 text-base md:text-lg">
+      <p>Experience the raw beauty of nature throughout 2025 with our meticulously curated wildlife calendar. Each month features a stunning photograph captured in the wild, printed on premium acid-free paper.</p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li>12 breathtaking wildlife photographs</li>
+        <li>Premium quality 250gsm art paper</li>
+        <li>Size: 11" x 14" (Desktop format)</li>
+        <li>Eco-friendly packaging</li>
+        <li>Limited edition of 100 pieces</li>
+      </ul>
+      <p class="text-xl md:text-2xl font-bold text-center mt-8">{price}</p>
+    </div>
+  </div>
+</section>

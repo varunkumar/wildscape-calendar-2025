@@ -1,0 +1,14 @@
+---
+interface Props {
+  dark?: boolean;
+}
+
+const { dark } = Astro.props;
+---
+
+<h2 class:list={[
+  "font-playfair text-3xl md:text-4xl mb-8 text-center",
+  dark ? "text-gray-900" : "text-white"
+]}>
+  <slot />
+</h2>

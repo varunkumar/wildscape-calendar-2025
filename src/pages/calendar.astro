@@ -1,0 +1,35 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/calendar/Hero.astro';
+import Gallery from '../components/calendar/Gallery.astro';
+import Description from '../components/calendar/Description.astro';
+import ReservationForm from '../components/calendar/ReservationForm.astro';
+import '@fontsource/playfair-display';
+import '@fontsource/lato';
+
+// Configuration
+const config = {
+  title: "2025 Wildlife Calendar",
+  subtitle: "Limited Edition • Hand-Crafted • Premium Quality",
+  price: "₹1,499 only",
+  formUrl: "YOUR_GOOGLE_FORM_URL"
+};
+---
+
+<Layout title="2025 Wildlife Calendar | Limited Edition">
+  <main class="snap-y snap-mandatory h-screen overflow-y-scroll">
+    <Hero title={config.title} subtitle={config.subtitle} />
+    <Gallery />
+    <Description price={config.price} />
+    <ReservationForm formUrl={config.formUrl} />
+  </main>
+</Layout>
+
+<style>
+  .font-playfair {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-lato {
+    font-family: 'Lato', sans-serif;
+  }
+</style>
