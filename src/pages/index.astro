@@ -1,26 +1,21 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Hero from '../components/calendar/Hero.astro';
-import Gallery from '../components/calendar/Gallery.astro';
-import Description from '../components/calendar/Description.astro';
-import ReservationForm from '../components/calendar/ReservationForm.astro';
-import '@fontsource/playfair-display';
 import '@fontsource/lato';
-
-// Configuration
-const config = {
-  title: "2025 Wildlife Calendar",
-  subtitle: "Limited Edition • Hand-Crafted • Premium Quality",
-  price: "₹1,499 only",
-  formEndpoint: "https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse"
-};
+import '@fontsource/playfair-display';
+import Description from '../components/calendar/Description.astro';
+import Gallery from '../components/calendar/Gallery.astro';
+import Hero from '../components/calendar/Hero.astro';
+import Payment from '../components/calendar/Payment.astro';
+import ReservationForm from '../components/calendar/ReservationForm.astro';
+import config from '../config/calendar.ts';
+import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="2025 Wildlife Calendar | Limited Edition">
+<Layout title="Wildscape Serenity Calendar 2025 | Limited Edition">
   <main class="snap-y snap-mandatory h-screen overflow-y-scroll">
     <Hero title={config.title} subtitle={config.subtitle} />
     <Gallery />
-    <Description price={config.price} />
+    <Description price={config.price} description={config.description} />
+    <Payment />
     <ReservationForm formEndpoint={config.formEndpoint} />
   </main>
 </Layout>

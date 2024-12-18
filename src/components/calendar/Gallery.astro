@@ -1,38 +1,42 @@
 ---
 const images = [
   {
-    url: "https://images.unsplash.com/photo-1546182990-dffeafbe841d",
-    alt: "Wildlife 2"
+    url: './images/leopard.jpg',
+    alt: 'Leopard',
   },
   {
-    url: "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46",
-    alt: "Wildlife 3"
+    url: './images/deer.jpg',
+    alt: 'Spotted Deer',
   },
   {
-    url: "https://images.unsplash.com/photo-1531494391841-6ac2ef3859b8",
-    alt: "Wildlife 4"
+    url: './images/flamingo.jpg',
+    alt: 'Flamingo',
   },
   {
-    url: "https://images.unsplash.com/photo-1549366021-9f761d450615",
-    alt: "Wildlife 5"
-  }
+    url: './images/langur.jpg',
+    alt: 'Grey Langur',
+  },
 ];
 ---
 
 <section class="snap-start min-h-screen bg-black flex items-center py-16">
   <div class="container mx-auto px-4">
-    <h2 class="text-white font-playfair text-3xl md:text-4xl mb-8 text-center">Featured Photographs</h2>
+    <h2 class="text-white font-playfair text-3xl md:text-4xl mb-8 text-center">
+      Featured Photographs
+    </h2>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
-      {images.map(image => (
-        <div class="aspect-w-16 aspect-h-9">
-          <img 
-            src={image.url} 
-            alt={image.alt} 
-            class="w-full h-full object-cover rounded-lg"
-            loading="lazy"
-          />
-        </div>
-      ))}
+      {
+        images.map((image) => (
+          <div class="aspect-w-16 aspect-h-9">
+            <img
+              src={image.url}
+              alt={image.alt}
+              class="w-full h-full object-cover rounded-lg"
+              loading="lazy"
+            />
+          </div>
+        ))
+      }
     </div>
   </div>
 </section>
