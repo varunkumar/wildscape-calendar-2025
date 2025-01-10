@@ -8,7 +8,7 @@ const { upiId, amount } = Astro.props;
 
 const generateGPayLink = (upiId: string, amount: number) => {
   const encodedUPI = encodeURIComponent(upiId);
-  return `upi://pay?pa=${encodedUPI}&pn=Varunkumar%20Nagarajan%20Wildscape%20Serenity%20Calendar&am=${amount}&cu=INR`;
+  return `upi://pay?pa=${encodedUPI}&pn=Varunkumar%20Nagarajan%20Wildscape%20Serenity%20Calendar&am=&cu=INR`;
 };
 
 const qrLink = generateGPayLink(upiId, amount);
